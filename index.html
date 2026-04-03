@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Azaléa – Bains d'Afrique : spa immersif à Winnipeg alliant hammam du Maghreb et soins d'Afrique subsaharienne."
+    />
+    <title>Accueil | Azaléa – Bains d'Afrique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Navigation principale">
+        <div class="sidebar__brand">
+          <a href="index.html" class="sidebar__brand-link">
+            <img src="assets/logo.png" alt="Azaléa – Hammam, Spa, Massage" width="200" height="120" />
+          </a>
+        </div>
+        <nav class="sidebar__nav">
+          <a href="index.html" class="sidebar__link sidebar__link--active">
+            <i class="fa-solid fa-house" aria-hidden="true"></i>
+            Accueil
+          </a>
+          <a href="services.html" class="sidebar__link">
+            <i class="fa-solid fa-spa" aria-hidden="true"></i>
+            Services
+          </a>
+          <a href="tarifs.html" class="sidebar__link">
+            <i class="fa-solid fa-tags" aria-hidden="true"></i>
+            Tarifs
+          </a>
+          <a href="contact.html" class="sidebar__link">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            Contact
+          </a>
+          <a href="promotions.html" class="sidebar__link">
+            <i class="fa-solid fa-gift" aria-hidden="true"></i>
+            Promotions
+          </a>
+          <a href="galerie.html" class="sidebar__link">
+            <i class="fa-solid fa-images" aria-hidden="true"></i>
+            Galerie
+          </a>
+        </nav>
+        <div class="sidebar__cta">
+          <a href="contact.html" class="btn btn--primary">Réserver</a>
+        </div>
+      </aside>
+
+      <div class="main-wrap">
+        <header class="topbar">
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="sidebar"
+            aria-label="Ouvrir le menu"
+          >
+            <span></span>
+          </button>
+          <p class="topbar__title">Accueil</p>
+          <div class="topbar__actions">
+            <span class="topbar__lang" title="Langue">FR</span>
+            <a href="contact.html" class="btn btn--primary">Réserver</a>
+          </div>
+        </header>
+
+        <main class="page-content page-content--wide">
+          <section class="hero reveal">
+            <div class="hero__media" aria-hidden="true">
+              <img
+                src="assets/Salle_de_massage.jpeg"
+                alt=""
+                width="1600"
+                height="900"
+                loading="eager"
+              />
+            </div>
+            <div class="hero__overlay"></div>
+            <div class="hero__inner">
+              <p class="hero__tagline">Azaléa – Bains d'Afrique</p>
+              <h1>Viens découvrir AZALÉA</h1>
+              <p>
+                Un spa immersif qui allie les traditions du Maghreb (hammam) et les soins
+                d'Afrique subsaharienne — accessible, authentique et centré sur l'expérience
+                sensorielle : rituels de purification, massages aux huiles et beurre de karité,
+                musique et senteurs.
+              </p>
+              <div class="hero__actions">
+                <a href="contact.html" class="btn btn--primary">Réserver</a>
+                <a href="services.html" class="btn btn--outline">Nos services</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="section reveal">
+            <div class="section__head">
+              <h2>Notre concept</h2>
+              <p>
+                Nous créons un pont entre nos racines africaines et la vie au Canada, pour une
+                évasion authentique et abordable au cœur de Winnipeg.
+              </p>
+            </div>
+            <div class="grid-3">
+              <article class="card card--border-gold reveal">
+                <div class="card__img-wrap">
+                  <img src="assets/Hamman_1.jpeg" alt="Espace hammam" width="800" height="500" loading="lazy" />
+                </div>
+                <div class="card__body">
+                  <h3>Hammam</h3>
+                  <p>
+                    Purification, chaleur enveloppante et rituels inspirés du Maghreb pour relâcher
+                    le corps et l'esprit.
+                  </p>
+                  <a href="tarifs.html" class="btn btn--outline" style="margin-top: 0.5rem">Voir les tarifs</a>
+                </div>
+              </article>
+              <article class="card card--border-gold reveal">
+                <div class="card__img-wrap">
+                  <img src="assets/Massage_1.jpeg" alt="Massage professionnel" width="800" height="500" loading="lazy" />
+                </div>
+                <div class="card__body">
+                  <h3>Massages</h3>
+                  <p>
+                    Techniques expertes, huiles nourrissantes et attention personnalisée pour une
+                    détente profonde.
+                  </p>
+                  <a href="tarifs.html" class="btn btn--outline" style="margin-top: 0.5rem">Voir les tarifs</a>
+                </div>
+              </article>
+              <article class="card card--border-gold reveal">
+                <div class="card__img-wrap">
+                  <img src="assets/Soin_1.jpeg" alt="Soins naturels" width="800" height="500" loading="lazy" />
+                </div>
+                <div class="card__body">
+                  <h3>Soins naturels</h3>
+                  <p>
+                    Soins visage et corps au karité et aux huiles, pour une peau lumineuse et une
+                    expérience sensorielle unique.
+                  </p>
+                  <a href="tarifs.html" class="btn btn--outline" style="margin-top: 0.5rem">Voir les tarifs</a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="section reveal">
+            <div class="section__head">
+              <h2>Nos valeurs</h2>
+              <p>Ce qui guide chaque moment passé chez Azaléa.</p>
+            </div>
+            <div class="grid-4">
+              <div class="value-card reveal">
+                <div class="value-card__icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></div>
+                <h3>Authenticité</h3>
+                <p>Rituels et produits fidèles aux traditions.</p>
+              </div>
+              <div class="value-card reveal">
+                <div class="value-card__icon"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i></div>
+                <h3>Accessibilité</h3>
+                <p>Un bien-être de qualité à un prix juste.</p>
+              </div>
+              <div class="value-card reveal">
+                <div class="value-card__icon"><i class="fa-solid fa-earth-africa" aria-hidden="true"></i></div>
+                <h3>Diversité culturelle</h3>
+                <p>Célébration des héritages maghrébin et subsaharien.</p>
+              </div>
+              <div class="value-card reveal">
+                <div class="value-card__icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+                <h3>Bien-être &amp; qualité</h3>
+                <p>Écoute, expertise et environnement apaisant.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="card reveal" style="padding: 2rem; text-align: center; max-width: 720px; margin: 0 auto">
+            <h2 style="margin-bottom: 0.5rem">À propos</h2>
+            <p style="color: var(--color-text-muted); margin-bottom: 1.25rem">
+              Porté par sept fondateurs·rices immigré·e·s d'Afrique, Azaléa partage un héritage
+              culturel riche. <strong>Mission :</strong> offrir une expérience de bien-être
+              accessible, favorisant la détente et la découverte.
+              <strong>Vision :</strong> devenir la référence du bien-être culturel à Winnipeg et au
+              Canada.
+            </p>
+            <a href="contact.html" class="btn btn--gold">Nous contacter</a>
+          </section>
+        </main>
+
+        <footer class="site-footer">
+          <div class="site-footer__inner">
+            <div class="site-footer__brand">
+              <img src="assets/logo.png" alt="Azaléa" width="180" height="100" loading="lazy" />
+              <p>Hammam · Spa · Massage — Winnipeg, Manitoba</p>
+            </div>
+            <div class="site-footer__links">
+              <h4>Navigation</h4>
+              <ul>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="tarifs.html">Tarifs</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div class="site-footer__social">
+              <h4>Suivez-nous</h4>
+              <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Snapchat"><i class="fa-brands fa-snapchat" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="site-footer__bottom">
+            &copy; <span id="year"></span> Azaléa – Bains d'Afrique. Tous droits réservés.
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

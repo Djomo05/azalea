@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact et réservations Azaléa – Bains d'Afrique à Winnipeg." />
+    <title>Contact | Azaléa – Bains d'Afrique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Navigation principale">
+        <div class="sidebar__brand">
+          <a href="index.html" class="sidebar__brand-link">
+            <img src="assets/logo.png" alt="Azaléa" width="200" height="120" />
+          </a>
+        </div>
+        <nav class="sidebar__nav">
+          <a href="index.html" class="sidebar__link"><i class="fa-solid fa-house"></i> Accueil</a>
+          <a href="services.html" class="sidebar__link"><i class="fa-solid fa-spa"></i> Services</a>
+          <a href="tarifs.html" class="sidebar__link"><i class="fa-solid fa-tags"></i> Tarifs</a>
+          <a href="contact.html" class="sidebar__link sidebar__link--active"><i class="fa-solid fa-envelope"></i> Contact</a>
+          <a href="promotions.html" class="sidebar__link"><i class="fa-solid fa-gift"></i> Promotions</a>
+          <a href="galerie.html" class="sidebar__link"><i class="fa-solid fa-images"></i> Galerie</a>
+        </nav>
+        <div class="sidebar__cta">
+          <a href="contact.html" class="btn btn--primary">Réserver</a>
+        </div>
+      </aside>
+
+      <div class="main-wrap">
+        <header class="topbar">
+          <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Menu">
+            <span></span>
+          </button>
+          <p class="topbar__title">Contact</p>
+          <div class="topbar__actions">
+            <span class="topbar__lang">FR</span>
+            <a href="tel:+12045550199" class="btn btn--outline"><i class="fa-solid fa-phone"></i> Appeler</a>
+          </div>
+        </header>
+
+        <main class="page-content page-content--wide">
+          <div class="section__head reveal">
+            <h1 style="margin-bottom: 0.35rem; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--color-gold)">
+              Réservez votre moment
+            </h1>
+            <p>
+              Réservations en ligne ou par téléphone. Nous répondons dans les meilleurs délais pour
+              confirmer votre créneau.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="reveal">
+              <form class="card" style="padding: 1.5rem" data-demo="true" action="#" method="post">
+                <h3 style="margin-top: 0; color: var(--color-gold)">Formulaire de contact</h3>
+                <div class="form-group">
+                  <label for="name">Nom complet</label>
+                  <input type="text" id="name" name="name" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="email">Courriel</label>
+                  <input type="email" id="email" name="email" required autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Téléphone</label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label for="service">Service souhaité</label>
+                  <select id="service" name="service">
+                    <option value="">— Choisir —</option>
+                    <option value="hammam">Hammam</option>
+                    <option value="massage">Massage</option>
+                    <option value="soin">Soin naturel</option>
+                    <option value="formule">Formule</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="message">Message / date souhaitée</label>
+                  <textarea id="message" name="message" required placeholder="Indiquez vos disponibilités…"></textarea>
+                </div>
+                <button type="submit" class="btn btn--gold" style="width: 100%">Envoyer la demande</button>
+              </form>
+            </div>
+
+            <div class="reveal">
+              <div class="info-block">
+                <h3><i class="fa-solid fa-location-dot" style="color: var(--color-teal)"></i> Emplacement</h3>
+                <p style="margin: 0; color: var(--color-text-muted)">
+                  <strong>Winnipeg, Manitoba</strong><br />
+                  Quartiers desservis ou à proximité : Saint-Boniface, Saint-Vital, St. Mary's —
+                  adresse exacte communiquée à la réservation.
+                </p>
+              </div>
+              <div class="info-block">
+                <h3><i class="fa-solid fa-phone" style="color: var(--color-teal)"></i> Téléphone</h3>
+                <p style="margin: 0">
+                  <a href="tel:+12045550199">(204) 555-0199</a>
+                  <span style="color: var(--color-text-muted); font-size: 0.9rem; display: block; margin-top: 0.35rem">
+                    Numéro indicatif — remplacez par votre ligne officielle.
+                  </span>
+                </p>
+              </div>
+              <div class="info-block">
+                <h3><i class="fa-solid fa-share-nodes" style="color: var(--color-teal)"></i> Réseaux sociaux</h3>
+                <div class="social-links" style="margin-top: 0.5rem">
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
+                </div>
+              </div>
+              <div class="map-embed reveal">
+                <iframe
+                  title="Carte Winnipeg"
+                  loading="lazy"
+                  allowfullscreen
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d367595.5835839849!2d-97.40211265!3d49.89540465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52ea73fbf91a1683%3A0x9b05c98d95bce9c8!2sWinnipeg%2C%20MB!5e0!3m2!1sfr!2sca!4v1700000000000!5m2!1sfr!2sca"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <footer class="site-footer">
+          <div class="site-footer__inner">
+            <div class="site-footer__brand">
+              <img src="assets/logo.png" alt="Azaléa" width="180" height="100" loading="lazy" />
+              <p>Contact · Réservations · Winnipeg</p>
+            </div>
+            <div class="site-footer__links">
+              <h4>Navigation</h4>
+              <ul>
+                <li><a href="tarifs.html">Tarifs</a></li>
+                <li><a href="promotions.html">Promotions</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+              </ul>
+            </div>
+            <div class="site-footer__social">
+              <h4>Suivez-nous</h4>
+              <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="site-footer__bottom">&copy; <span id="year"></span> Azaléa – Bains d'Afrique.</div>
+        </footer>
+      </div>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Galerie photo Azaléa – hammam, massages, soins et espaces à Winnipeg." />
+    <title>Galerie | Azaléa – Bains d'Afrique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Navigation principale">
+        <div class="sidebar__brand">
+          <a href="index.html" class="sidebar__brand-link">
+            <img src="assets/logo.png" alt="Azaléa" width="200" height="120" />
+          </a>
+        </div>
+        <nav class="sidebar__nav">
+          <a href="index.html" class="sidebar__link"><i class="fa-solid fa-house"></i> Accueil</a>
+          <a href="services.html" class="sidebar__link"><i class="fa-solid fa-spa"></i> Services</a>
+          <a href="tarifs.html" class="sidebar__link"><i class="fa-solid fa-tags"></i> Tarifs</a>
+          <a href="contact.html" class="sidebar__link"><i class="fa-solid fa-envelope"></i> Contact</a>
+          <a href="promotions.html" class="sidebar__link"><i class="fa-solid fa-gift"></i> Promotions</a>
+          <a href="galerie.html" class="sidebar__link sidebar__link--active"><i class="fa-solid fa-images"></i> Galerie</a>
+        </nav>
+        <div class="sidebar__cta">
+          <a href="contact.html" class="btn btn--primary">Réserver</a>
+        </div>
+      </aside>
+
+      <div class="main-wrap">
+        <header class="topbar">
+          <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Menu">
+            <span></span>
+          </button>
+          <p class="topbar__title">Galerie</p>
+          <div class="topbar__actions">
+            <span class="topbar__lang">FR</span>
+            <a href="contact.html" class="btn btn--primary">Réserver</a>
+          </div>
+        </header>
+
+        <main class="page-content page-content--wide">
+          <div class="section__head reveal">
+            <h1 style="margin-bottom: 0.35rem; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--color-gold)">
+              Immersion visuelle
+            </h1>
+            <p>
+              Découvrez nos espaces et soins. Cliquez sur une image pour l'agrandir. Utilisez les
+              filtres pour parcourir par thème.
+            </p>
+          </div>
+
+          <div class="gallery-filters reveal" role="tablist" aria-label="Filtrer la galerie">
+            <button type="button" class="filter-btn filter-btn--active" data-filter="all" role="tab" aria-selected="true">
+              Tout
+            </button>
+            <button type="button" class="filter-btn" data-filter="hammam" role="tab" aria-selected="false">Hammam</button>
+            <button type="button" class="filter-btn" data-filter="massage" role="tab" aria-selected="false">Massage</button>
+            <button type="button" class="filter-btn" data-filter="soins" role="tab" aria-selected="false">Soins</button>
+            <button type="button" class="filter-btn" data-filter="espaces" role="tab" aria-selected="false">Espaces</button>
+          </div>
+
+          <div class="gallery-grid">
+            <div
+              class="gallery-item reveal"
+              data-category="hammam"
+              data-fullsrc="assets/Hamman_1.jpeg"
+              data-caption="Hammam — ambiance chaleureuse"
+            >
+              <img src="assets/Hamman_1.jpeg" alt="Hammam Azaléa" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Hammam</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="hammam"
+              data-fullsrc="assets/Hamman_2.jpeg"
+              data-caption="Détails hammam"
+            >
+              <img src="assets/Hamman_2.jpeg" alt="Détail hammam" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Hammam</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="hammam"
+              data-fullsrc="assets/Hamman_3.jpeg"
+              data-caption="Expérience hammam"
+            >
+              <img src="assets/Hamman_3.jpeg" alt="Espace hammam" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Hammam</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="massage"
+              data-fullsrc="assets/Massage_1.jpeg"
+              data-caption="Massage professionnel"
+            >
+              <img src="assets/Massage_1.jpeg" alt="Séance de massage" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Massage</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="massage"
+              data-fullsrc="assets/Massage_2.jpeg"
+              data-caption="Détente massage"
+            >
+              <img src="assets/Massage_2.jpeg" alt="Massage détente" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Massage</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="massage"
+              data-fullsrc="assets/Massage_3.jpeg"
+              data-caption="Ambiance soin"
+            >
+              <img src="assets/Massage_3.jpeg" alt="Ambiance massage" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Massage</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="soins"
+              data-fullsrc="assets/Soin_1.jpeg"
+              data-caption="Soin corps — textures"
+            >
+              <img src="assets/Soin_1.jpeg" alt="Soin corps" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Soins</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="soins"
+              data-fullsrc="assets/Soin_2.jpeg"
+              data-caption="Rituel de soin"
+            >
+              <img src="assets/Soin_2.jpeg" alt="Rituel soin" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Soins</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="soins"
+              data-fullsrc="assets/Soin_du_visage.jpeg"
+              data-caption="Soin du visage"
+            >
+              <img src="assets/Soin_du_visage.jpeg" alt="Soin du visage" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Soins</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="espaces"
+              data-fullsrc="assets/Spa.jpeg"
+              data-caption="Espace spa"
+            >
+              <img src="assets/Spa.jpeg" alt="Espace spa" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Espaces</span>
+            </div>
+            <div
+              class="gallery-item reveal"
+              data-category="espaces"
+              data-fullsrc="assets/Salle_de_massage.jpeg"
+              data-caption="Salle de massage"
+            >
+              <img src="assets/Salle_de_massage.jpeg" alt="Salle de massage" width="800" height="600" loading="lazy" />
+              <span class="gallery-item__label">Espaces</span>
+            </div>
+          </div>
+        </main>
+
+        <footer class="site-footer">
+          <div class="site-footer__inner">
+            <div class="site-footer__brand">
+              <img src="assets/logo.png" alt="Azaléa" width="180" height="100" loading="lazy" />
+              <p>Galerie · Winnipeg</p>
+            </div>
+            <div class="site-footer__links">
+              <h4>Liens</h4>
+              <ul>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div class="site-footer__social">
+              <h4>Réseaux</h4>
+              <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="site-footer__bottom">&copy; <span id="year"></span> Azaléa – Bains d'Afrique.</div>
+        </footer>
+      </div>
+    </div>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Agrandissement de la photo">
+      <div class="lightbox__inner">
+        <button type="button" class="lightbox__close" aria-label="Fermer la fenêtre">&times;</button>
+        <img class="lightbox__img" src="" alt="" />
+        <p class="lightbox__caption"></p>
+      </div>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
